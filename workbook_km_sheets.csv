@@ -1,0 +1,31 @@
+sheet,n_rows,n_events,n_censored,n_censored_at_60,n_event_times_with_2_decimals,n_distinct_event_times,n_status_runs,max_months
+Figure 3J,215,100,115,115,93,99,4,60
+Figure 3K,195,107,88,88,92,105,4,60
+Figure 4H,286,151,135,135,138,150,4,60
+Figure 4I,212,106,106,106,89,105,4,60
+Figure 5G,106,52,54,54,0,45,69,60
+Figure 5H,350,172,178,178,0,76,170,60
+Figure 6I_MSI,45,19,26,26,0,19,12,60
+Figure 6I_MSS_EMT,38,23,15,15,0,22,19,60
+Figure 6I_MSS_TP53,80,37,43,43,0,32,41,60
+Figure 6I_MSS_TP53+,54,24,30,30,0,24,31,60
+Figure 7A,142,40,102,102,0,34,34,60
+Figure 7B,656,270,386,386,0,167,184,60
+Figure 7C,965,567,398,398,0,248,308,60
+Figure 7D,58,20,38,38,0,18,16,60
+Figure 7E,262,110,152,152,98,109,119,60
+Figure 7F,642,350,292,292,0,180,252,60
+Supplementary Figure 4C,855,423,432,432,0,203,428,60
+Supplementary Figure 6A,87,41,46,46,0,41,4,60
+Supplementary Figure 6C,462,233,229,229,0,136,229,60
+Supplementary Figure 6E,676,337,339,339,0,178,337,60
+Supplementary Figure 6G,179,86,93,93,0,63,86,60
+Supplementary Figure 13A,60,16,44,44,0,14,23,60
+Supplementary Figure 13B,39,13,26,26,0,12,4,60
+Supplementary Figure 13C,43,11,32,32,0,10,8,60
+Supplementary Figure 13D,305,133,172,172,0,101,149,60
+Supplementary Figure 13E,157,65,92,92,0,57,4,60
+Supplementary Figure 13F,194,72,122,122,0,64,32,60
+Supplementary Figure 13G,490,274,216,216,0,176,252,60
+Supplementary Figure 13H,214,135,79,79,0,103,4,60
+Supplementary Figure 13I,261,158,103,103,0,103,52,60

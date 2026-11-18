@@ -108,7 +108,7 @@ First and last three event times of each sheet; all 464 rows are in `compare.csv
 - **Figure 3J's P.** The recomputed log-rank P (0.0046) differs from the legend's 0.006; Gehan–Breslow and Tarone–Ware variants give 0.0018 and 0.0028, so none matches. The legend may use a different test, group assignment or data version.
 - **Censored rows.** The 444 `Status` 0 rows are constant 60 and are not a generator output. Whether 60 is a data cut-off or a placeholder is not stated.
 - **The interval counts.** Why each interval has the count it has (for example 3, 32, 40, 23, 5 in Figure 4H group 1) is not predicted by the generator.
-- **Other sheets.** The screen tested 461 numeric columns of the workbook and found only these four sheets (`screen/screen_run_meta.json`). Supplementary Figure 6A has event times with five decimals; it was screened with no match.
+- **Other sheets.** The screen tested 461 numeric columns of the workbook and found only these four sheets (the screen's run record). Supplementary Figure 6A has event times with five decimals; it was screened with no match.
 - **How the values entered the paper.** A reproduced match does not tell this.
 
 ## Open checks
